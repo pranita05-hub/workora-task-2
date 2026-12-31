@@ -4,7 +4,7 @@ A responsive landing page for a made-up cafe: a header that becomes a menu on ph
 
 **Built for:** Workora Web Development, Task 2 (Responsive Landing Page)
 
-**See it live:** PASTE YOUR LIVE ADDRESS HERE
+**See it live:** https://pranita05-hub.github.io/workora-task-2/
 
 ![Kettle Lane in a browser](screenshot.png)
 
